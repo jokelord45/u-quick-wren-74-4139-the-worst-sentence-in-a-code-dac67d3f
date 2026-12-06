@@ -1,0 +1,1 @@
+I see you've replaced the entire auth system with a single comment that says 'trust me' — bold strategy, let's see how it plays out in production.
